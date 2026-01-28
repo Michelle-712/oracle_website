@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Navigation</title>
+    <style>
+        .navbar{
+            background-color: darkslategrey;
+            padding: 15px 30px;
+            width: 100%;
+        }
+        .nav-container{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 90%;
+        }
+        .logo{
+            color: white;
+            fontsize: 26px;
+            font-weight: bold;
+        }
+        .nav-menu{
+            display: flex;
+            list-style: none;
+            gap: 40px;
+        }
+        .nav-link{
+            color: white;
+            text-decoration: none;
+            font-size: 20px;
+            font-weight: bold;
+        }
+        .signup-btn{
+            font-size: 20px;
+            font-weight: bold;
+            background-color: lightsteelblue;
+            border-radius: 10px;
+            color: white;
+            border: none;
+        }
+        .signup-btn:hover{
+            background-color: black;
+            color: white;
+        }
+        .nav-link:hover{
+            background-color: black;
+            color: white;
+            padding: 10px;
+            border-radius: 15px;
+        }
+img{
+    width: 50%;
+    margin: auto;
+    border-radius: 10px;
+    display: block;
+}
+
+
+    </style>
+</head>
+<body>
+<nav class="navbar">
+    <div class="nav-container">
+        <div class="logo">
+            MyBrand
+        </div>
+        <ul class="nav-menu">
+
+            <li class="nav-item"><a href="#" class="nav-link">Home</a></li>
+            <li class="nav-item"><a href="#about" class="nav-link">About Us</a></li>
+            <li class="nav-item"><a href="#contact" class="nav-link">Contact Us</a></li>
+            <li class="nav-item"><a href="#gallery" class="nav-link">Gallery</a></li>
+        </ul>
+        <div class="nav-button">
+            <button class="signup-btn">Sign Up</button>
+        </div>
+    </div>
+</nav>
+<div class="hero-image">
+    <img src="../Hospital/assets/images/istockphoto-1757344400-1024x1024.jpg" alt="students">
+</div>
+</body>
+</html>
